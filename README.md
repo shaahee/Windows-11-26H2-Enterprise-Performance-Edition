@@ -1,4 +1,4 @@
-# Windows-11-Enterprise-Performance-Edition
+# Windows 11 26H2 Enterprise High Performance Edition
 The goal is simple: make Windows perform the way it should, fast, clean, lightweight, and without unnecessary baggage.
 
 After years of experience, testing, and countless tweaks, I'm finally releasing the first version (v0.1) of my customized Windows 11 26H2 Enterprise x64 build.
@@ -28,5 +28,18 @@ I'm releasing version 0.1 to get the community involved, gather real-world feedb
 One more thing... I still haven't figured out what to name this project. LOL.
 
 Give it a try, share your experience, report anything unusual, and let me know what you think!
+
+Download link below and yes it is f**** fast 😂 - DM if you can't see the link. 🤔
+https://fuckingfast.net/wvr26n3wrjpj
+
+Snapshots:
+<img width="1080" height="370" alt="image" src="https://github.com/user-attachments/assets/f782b599-6cf1-4816-a80d-b34695d80a25" />
+<img width="613" height="652" alt="image" src="https://github.com/user-attachments/assets/ea4d16e4-bb87-4918-9fe0-0bbb1aeffcfd" />
+<img width="1033" height="712" alt="image" src="https://github.com/user-attachments/assets/e2755200-991a-4c0d-bc44-c73e4b6ba9da" />
+<img width="1011" height="717" alt="image" src="https://github.com/user-attachments/assets/89ab5edb-77ed-4221-986e-edb4e4496894" />
+<img width="764" height="530" alt="image" src="https://github.com/user-attachments/assets/2ddf0e00-08bf-4ded-a0c9-5ec240125613" />
+
+
+
 
 Built for performance. Designed for control. Windows without the unnecessary stuff.
